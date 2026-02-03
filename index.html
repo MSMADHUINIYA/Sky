@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyWay Travels</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  
+  <style>
+   
+    .fade-zoom {
+      animation: fadeZoom 1.5s ease-out forwards;
+    }
+
+    @keyframes fadeZoom {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    }
+    .price-hover {
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+    .price-hover:hover {
+      border-color: #f97316;
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <header class="bg-sky-500 text-white">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">SkyWay Travels</h1>
+      <nav class="space-x-6 hidden md:block">
+        <a href="#" class="hover:text-orange-300">Home</a>
+        <a href="#" class="hover:text-orange-300">Destinations</a>
+        <a href="#" class="hover:text-orange-300">Packages</a>
+        <a href="#" class="hover:text-orange-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section
+    class="h-[70vh] bg-cover bg-center flex items-center justify-center"
+    style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');"
+  >
+    <div class="bg-black/50 p-10 rounded-xl text-center fade-zoom">
+      <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+        Explore the World With Us
+      </h2>
+      <p class="text-white text-lg">
+        Unforgettable journeys. Amazing destinations.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">Popular Destinations</h2>
+
+      <div class="grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+        <!-- Card 1 -->
+        <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Paris</h3>
+            <p>Experience romance, culture, and iconic landmarks.</p>
+          </div>
+        </div>
+
+        <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Bali">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Bali</h3>
+            <p>Relax on beautiful beaches and tropical vibes.</p>
+          </div>
+        </div>
+
+     
+        <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada" alt="Dubai">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Dubai</h3>
+            <p>Luxury shopping, modern architecture, and desert safaris.</p>
+          </div>
+        </div>
+
+       
+        <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Switzerland">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Switzerland</h3>
+            <p>Snowy mountains, scenic trains, and peaceful towns.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-sky-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">Travel Packages</h2>
+
+      <div class="grid gap-8 md:grid-cols-3">
+       
+        <div class="price-hover bg-white rounded-xl border p-8 text-center">
+          <h3 class="text-xl font-semibold mb-4">Basic</h3>
+          <p class="text-3xl font-bold mb-4">$499</p>
+          <ul class="mb-6 space-y-2">
+            <li>✔ 3 Days / 2 Nights</li>
+            <li>✔ Budget Hotels</li>
+            <li>✔ Local Tours</li>
+          </ul>
+          <button class="bg-sky-500 text-white px-6 py-2 rounded-lg hover:bg-sky-600">
+            Book Now
+          </button>
+        </div>
+
+        <div class="price-hover bg-white rounded-xl border-4 border-orange-400 p-8 text-center">
+          <h3 class="text-xl font-semibold mb-4">Premium ⭐</h3>
+          <p class="text-3xl font-bold mb-4">$999</p>
+          <ul class="mb-6 space-y-2">
+            <li>✔ 5 Days / 4 Nights</li>
+            <li>✔ 4-Star Hotels</li>
+            <li>✔ Guided Tours</li>
+          </ul>
+          <button class="bg-orange-500 text-white px-6 py-2 rounded-lg hover:bg-orange-600">
+            Book Now
+          </button>
+        </div>
+
+        <div class="price-hover bg-white rounded-xl border p-8 text-center">
+          <h3 class="text-xl font-semibold mb-4">Luxury</h3>
+          <p class="text-3xl font-bold mb-4">$1999</p>
+          <ul class="mb-6 space-y-2">
+            <li>✔ 7 Days / 6 Nights</li>
+            <li>✔ 5-Star Hotels</li>
+            <li>✔ Private Tours</li>
+          </ul>
+          <button class="bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600">
+            Book Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-sky-500 text-white py-6">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+      <p>📞 +91 98765 43210 | ✉ info@skywaytravels.com</p>
+      <div class="space-x-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-orange-300">Facebook</a>
+        <a href="#" class="hover:text-orange-300">Instagram</a>
+        <a href="#" class="hover:text-orange-300">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
